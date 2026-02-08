@@ -1,0 +1,8 @@
+node_modules
+tmp
+.DS_Store
+dist
+coverage
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
